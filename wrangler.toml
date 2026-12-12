@@ -61,3 +61,12 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-2223cdca-7c5-youtube-languag.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "yt-transcript-2223cdca-preview"
+database_id = "5d7004a7-34ec-42ed-be20-09a55b4138f8"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "yt-transcript-2223cdca-production"
+database_id = "b369ec61-0153-43ec-ac07-9f5df92b51bd"

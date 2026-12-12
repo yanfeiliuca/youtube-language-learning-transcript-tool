@@ -1,0 +1,99 @@
+{
+  "title": "YouTube Language Learning Transcript Tool: Free SRT Practice",
+  "description": "Free tool: import an SRT or WebVTT subtitle file, pick the lines to shadow and export a timed practice worksheet. No extension; your file stays on your device.",
+  "h1": "YouTube Language Learning Transcript Tool",
+  "heroText": "Import the subtitle file you already have, pick the lines you want to say out loud and take away a worksheet that points back to each original line. It is free to try, needs no extension, and your file is read on your own device.",
+  "ctas": [
+    {
+      "label": "Import my subtitle file",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "import-and-timestamps",
+      "title": "Import and timestamps",
+      "body": "Drop in an SRT or WebVTT file you are allowed to use. Every subtitle line appears with its start and end time, so you can find the sentence again in the original video.",
+      "items": [
+        {
+          "title": "Plain text, exact times",
+          "body": "The wording and timestamps are shown as the file has them. Nothing is translated, rewritten or scored."
+        },
+        {
+          "title": "A bad file can be retried",
+          "body": "If a file cannot be read, you get a message saying so and can load another one straight away."
+        }
+      ]
+    },
+    {
+      "id": "practice-and-export",
+      "title": "Practice and export",
+      "body": "Choose only the lines worth repeating, say them along with the original audio, and tick each one off when it feels natural.",
+      "steps": [
+        {
+          "title": "Select your lines",
+          "body": "Pick a handful of sentences from the imported list. The rest stay out of your way."
+        },
+        {
+          "title": "Shadow each one",
+          "body": "Play the original audio from the line's start time in the video you already have open, then repeat it aloud. If you keep a local copy of the clip, you can play it line by line instead."
+        },
+        {
+          "title": "Export the worksheet",
+          "body": "Get a printable practice worksheet with the selected lines, their start and end times and blank review prompts. Next time, the times take you straight back to each line on any device."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What it does not do",
+      "body": "This is a practice tool for subtitle files you already hold, not a way to fetch captions.",
+      "items": [
+        {
+          "title": "No links, no fetching",
+          "body": "Pasting a video link will not work. If YouTube shows a transcript for your video, you can read it there; to practise here you need a file."
+        },
+        {
+          "title": "No translation or grading",
+          "body": "It does not translate, transcribe or judge your pronunciation."
+        },
+        {
+          "title": "Free use and plans",
+          "body": "You get 5 free uses a day; after that, sign up free with your email to continue. Saving many sets across devices is covered on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "Your files",
+          "body": "Files stay on your device while you practise; the [privacy page](/privacy/) explains the rest."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Ready to practise?",
+      "body": "Your next sentence is one file away."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I use auto-generated YouTube captions?",
+      "answer": "Only if you have them as an SRT or WebVTT file you are allowed to use. YouTube's own caption export needs edit rights on the video, according to its [developer documentation](https://developers.google.com/youtube/v3/docs/captions/download), so many learners use a file from a teacher or creator."
+    },
+    {
+      "question": "Can I view a video's transcript on YouTube itself?",
+      "answer": "Yes. YouTube shows a transcript beside many captioned videos, as its [Help Center](https://support.google.com/youtube/answer/15930243?hl=en) explains. That helps you find a line; this tool then turns lines you choose into a worksheet. This site is independent and not affiliated with YouTube."
+    },
+    {
+      "question": "Do I need to install anything?",
+      "answer": "No. It works in the browser page, without an extension."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Youtube Language Learning Transcript Tool",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web browser",
+    "description": "Import an SRT or WebVTT subtitle file, select lines to practise and export a timed worksheet."
+  }
+}

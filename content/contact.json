@@ -1,0 +1,69 @@
+{
+  "title": "Contact Youtube Language Learning Transcript Tool",
+  "description": "Write to the owner through the message form: a wrong result, a missing feature, a billing question or a privacy request. Say what to include so we can act on it.",
+  "h1": "Contact us",
+  "heroText": "Use the message form on this page to reach the person who runs Youtube Language Learning Transcript Tool. Tell us what happened and what you expected, and we will reply to the email you give in the form.",
+  "ctas": [
+    {
+      "label": "Write your message",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Each kind of message needs different details. Pick the one that fits and include what is listed.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Describe the subtitle file you imported (SRT or WebVTT), the line or timestamps that went wrong, and what you expected to see. Never paste material you have no right to share."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Tell us the study task you were trying to finish, such as shadowing selected lines or building a practice worksheet, and where the tool stopped you."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Name the plan, the email on your membership and what you were charged. Cancellation and refund terms are on the [refund page](/refund/), so check there first."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say which saved sets or account email you want removed. How data is handled is described in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-do",
+      "title": "What we cannot help with",
+      "body": "This is a small independent site run by its owner, so some requests are outside it.",
+      "items": [
+        {
+          "title": "Files you do not own",
+          "body": "We cannot supply, unlock or fetch subtitles for a video. You bring the file, and we cannot confirm whether you may use it."
+        },
+        {
+          "title": "Other services",
+          "body": "Problems with YouTube itself, a video's own captions or another provider's account belong with that service."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Ready to write?",
+      "body": "Send the message with the details above."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Youtube Language Learning Transcript Tool",
+    "url": "https://site.example/contact/"
+  }
+}

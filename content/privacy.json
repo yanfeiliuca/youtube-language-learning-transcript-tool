@@ -1,0 +1,62 @@
+{
+  "title": "Privacy Policy | Youtube Language Learning Transcript Tool",
+  "description": "What the tool handles, where it runs, what the sign-in and checkout records hold, and how to ask us to delete your data.",
+  "h1": "Privacy policy",
+  "heroText": "Your subtitle files are read in your own browser while you practise. This page lists what the site handles beyond that and how long it stays. See the [practice tool](/) for what it does.",
+  "ctas": [
+    {
+      "label": "Back to the practice tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "data-we-handle",
+      "title": "Data we handle",
+      "body": "Three kinds of data can pass through the site.",
+      "items": [
+        {
+          "title": "Files and settings",
+          "body": "The subtitle files and lines you give the tool are used only to do the job you asked for, in your browser. They are not kept after that unless you choose to save them."
+        },
+        {
+          "title": "Account email",
+          "body": "If you sign up, we keep your email for sign-in, purchases and the receipts and notices that go with them, until you ask us to delete the account."
+        },
+        {
+          "title": "Payment details",
+          "body": "Entered at the hosted checkout and held by the payment provider, never by this site. The checkout states any tax."
+        }
+      ]
+    },
+    {
+      "id": "processors",
+      "title": "Who processes it",
+      "body": "Practice runs on your device. Sign-in and the paid features use the site's sign-in provider, a hosted payment provider, and Cloudflare storage and email for saved sets and notices."
+    },
+    {
+      "id": "cookies-rights",
+      "title": "Cookies and your rights",
+      "body": "Only the cookies sign-in and checkout need are used; there are no advertising or tracking cookies, so clearing this site's cookies in your browser withdraws them. To access or delete your data, write through the form on the [contact page](/contact/). Refund terms are on the [refund page](/refund/), and this site is independent and not affiliated with the brands it names."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy policy",
+    "author": {
+      "@type": "Organization",
+      "name": "Youtube Language Learning Transcript Tool"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Language Learning Transcript Tool"
+    }
+  }
+}

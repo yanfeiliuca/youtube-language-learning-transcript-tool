@@ -1,0 +1,66 @@
+{
+  "title": "Youtube Language Learning Transcript Tool Terms of Use",
+  "description": "The rules for using the site: bring subtitle files you may use, keep exports for personal study, and how plans, accounts and changes work.",
+  "h1": "Terms of use",
+  "heroText": "These terms cover how you may use Youtube Language Learning Transcript Tool, a site that turns subtitle files into practice material. By using it you agree to them. The site is independent and not affiliated with YouTube or any video owner.",
+  "ctas": [
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "your-files",
+      "title": "Your files and content",
+      "body": "You decide what goes in, and you are responsible for having the right to use it.",
+      "items": [
+        {
+          "title": "Material you import",
+          "body": "Import only SRT, WebVTT or transcript text you made, were given, or are allowed to study. The site does not fetch captions or original audio for you."
+        },
+        {
+          "title": "What you export",
+          "body": "Practice worksheets, selected lines and review prompts are for your own study or teaching. Do not republish another person's transcript as your own."
+        }
+      ]
+    },
+    {
+      "id": "accounts-plans",
+      "title": "Accounts and plans",
+      "body": "Free use needs no account up to the daily limit; after that, a free email membership continues it.",
+      "items": [
+        {
+          "title": "Paid plans",
+          "body": "Plans renew each period until cancelled. Prices and limits are shown on the [pricing page](/pricing/) when you buy, and cancelling and refunds follow the [refund policy](/refund/)."
+        },
+        {
+          "title": "Fair use",
+          "body": "Do not abuse the service, bypass the daily limit, or use it for unlawful material. We may suspend an account that does."
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Service and changes",
+      "body": "The tool is provided as it is, and results from your own files depend on their quality.",
+      "items": [
+        {
+          "title": "No guarantee of accuracy",
+          "body": "Timestamps and lines come from the file you give us. Check them against the video before relying on them."
+        },
+        {
+          "title": "Updating these terms",
+          "body": "If terms change, the new version is posted here. Questions go through the [contact page](/contact/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of use",
+    "url": "https://site.example/terms/"
+  }
+}

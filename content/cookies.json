@@ -1,0 +1,55 @@
+{
+  "title": "Youtube Language Learning Transcript Tool Cookie Policy",
+  "description": "Which cookies and browser storage the site uses to keep you signed in, count daily free uses and remember settings.",
+  "h1": "Cookie policy",
+  "heroText": "Youtube Language Learning Transcript Tool uses a small amount of browser storage to run. This page lists what is stored and why, so you can decide what to allow.",
+  "ctas": [
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-store",
+      "title": "What is stored",
+      "body": "Storage serves the tool and your membership only.",
+      "items": [
+        {
+          "title": "Sign-in",
+          "body": "A session cookie keeps you signed in after you confirm your email, so you do not repeat it on every page."
+        },
+        {
+          "title": "Daily free uses",
+          "body": "A small marker counts your free uses for the day, so the limit and the free membership prompt work."
+        },
+        {
+          "title": "Local processing",
+          "body": "Imported SRT and WebVTT files are handled on your device. Files and your settings stay in browser storage unless you save a set to your account."
+        }
+      ]
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "You can clear storage at any time in your browser settings.",
+      "items": [
+        {
+          "title": "Clearing cookies",
+          "body": "Signing out and clearing data resets the daily count on this device and removes locally kept settings. Saved sets in your account are not affected."
+        },
+        {
+          "title": "More detail",
+          "body": "What we do with account data is in the [privacy policy](/privacy/). Ask anything through the [contact page](/contact/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie policy",
+    "url": "https://site.example/cookies/"
+  }
+}

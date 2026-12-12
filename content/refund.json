@@ -1,0 +1,55 @@
+{
+  "title": "Youtube Language Learning Transcript Tool Refund Policy",
+  "description": "How cancelling works, what you keep after you cancel, and how to ask for a refund on a Plus or Pro plan.",
+  "h1": "Refund and cancellation",
+  "heroText": "Cancel a Plus or Pro plan whenever you like and keep it until the end of the period you paid for. If something went wrong with a charge, here is how to ask us to put it right.",
+  "ctas": [
+    {
+      "label": "Ask about a charge",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "Plans renew automatically until you cancel.",
+      "items": [
+        {
+          "title": "How to cancel",
+          "body": "Write through the [contact page](/contact/) from the email on your membership. We stop the renewal, and no further period is charged."
+        },
+        {
+          "title": "After you cancel",
+          "body": "Paid features run to the end of the paid period. Then the account returns to free use."
+        }
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "Asking for a refund",
+      "body": "Requests are reviewed one at a time, and we reply to the email you give.",
+      "items": [
+        {
+          "title": "What to include",
+          "body": "The plan name, the email on your membership, the date of the charge and why you are asking."
+        },
+        {
+          "title": "Charges we correct",
+          "body": "A duplicate charge or a charge after a confirmed cancellation is refunded. Other requests are decided case by case."
+        },
+        {
+          "title": "Prices",
+          "body": "Plan prices and the first-month offer are on the [pricing page](/pricing/); the [terms](/terms/) govern use of the service."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund and cancellation",
+    "url": "https://site.example/refund/"
+  }
+}

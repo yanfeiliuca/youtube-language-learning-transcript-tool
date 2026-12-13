@@ -161,7 +161,15 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    const response = ["/api/contact", "/api/_site/events"].includes(new URL(request.url).pathname) ? await submit(request,env) : await env.ASSETS.fetch(request);
+    const url = new URL(request.url);
+    if (env.SHIPSITE_ENVIRONMENT === "production" && url.hostname.endsWith(".workers.dev") && env.NEXT_PUBLIC_SITE_URL) {
+      const site = new URL(env.NEXT_PUBLIC_SITE_URL);
+      if (site.protocol === "https:" && site.hostname !== url.hostname) {
+        url.host = site.host;
+        return Response.redirect(url.href, 301);
+      }
+    }
+    const response = ["/api/contact", "/api/_site/events"].includes(url.pathname) ? await submit(request,env) : await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

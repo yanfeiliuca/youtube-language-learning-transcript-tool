@@ -46,26 +46,6 @@
       ]
     },
     {
-      "id": "printed-worksheet",
-      "title": "What your printed worksheet looks like",
-      "body": "Here’s how a line from the shadowing guide appears on a printable subtitle practice worksheet.",
-      "items": [
-        {
-          "title": "Selected subtitle",
-          "body": "00:01–00:03 I missed the bus."
-        },
-        {
-          "title": "Worksheet entry",
-          "body": "[ ] 00:01 – 00:03\nI missed the bus.\nReview note: __________________________"
-        }
-      ]
-    },
-    {
-      "id": "review-notes",
-      "title": "From selected subtitles to review notes",
-      "body": "To make an SRT practice worksheet, choose a local SRT file in the tool above, select the lines you want and choose Download worksheet. WebVTT works too. Print the sheet and write a listening cue under the line, such as “Can I hear the end of missed before the?” Tomorrow, replay 00:01–00:03 with the words covered and listen for that sound."
-    },
-    {
       "id": "limits",
       "title": "What it does not do",
       "body": "This is a practice tool for subtitle files you already hold, not a way to fetch captions.",

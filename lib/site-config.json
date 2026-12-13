@@ -2,7 +2,7 @@
   "title": "YouTube Language Learning Transcript Tool: Practice SRT Lines",
   "description": "Import an SRT or VTT file, practice the lines you choose, and export a worksheet. Files stay on your device.",
   "brandName": "Youtube Language Learning Transcript Tool",
-  "domain": "youtube-language-learning-transcript-tool.shipsite-preview.dev",
+  "domain": "transcriptpractice.com",
   "language": "en",
   "locales": [],
   "routes": [
@@ -42,7 +42,7 @@
       "copyContractRef": "copy:11688d89905938f55c3b3d3083dbc70575979cd112393c8801116ae125281c1a",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-13"
+      "lastModified": "2026-12-12"
     },
     {
       "path": "/privacy/",
@@ -815,6 +815,5 @@
       "google_sign_in",
       "payment_platform"
     ]
-  },
-  "attribution": false
+  }
 }

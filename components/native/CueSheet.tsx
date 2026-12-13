@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { ToolFrame, Dropzone, PrimaryAction } from "../Layout";
 import { parseCues, type Cue } from "../../lib/cue-parser";
 import type { UiStrings } from "../../lib/ui-strings";
@@ -16,9 +16,21 @@ export function CueSheet({ t }: { t: UiStrings }) {
     [playing, setPlaying] = useState(-1),
     [clipError, setClipError] = useState(false);
   const pick = useRef<HTMLInputElement>(null),
+    clipInput = useRef<HTMLInputElement>(null),
     video = useRef<HTMLVideoElement>(null),
     job = useRef(0),
     result = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const media = video.current;
+    if (!media || !clip || !sheet) return;
+    media.src = clip;
+    return () => {
+      // Cancel pending range reads before the local file URL is released.
+      media.pause();
+      media.removeAttribute("src");
+      media.load();
+    };
+  }, [sheet, clip]);
   useEffect(
     () => () => {
       if (clip) URL.revokeObjectURL(clip);
@@ -95,11 +107,15 @@ export function CueSheet({ t }: { t: UiStrings }) {
       return;
     }
     try {
-      if (v.duration <= cues[i].startSeconds) throw Error();
+      if (v.duration <= cues[i].startSeconds) {
+        v.pause();
+        throw Error();
+      }
       v.currentTime = cues[i].startSeconds;
       setPlaying(i);
       await v.play();
-    } catch {
+    } catch (e) {
+      if (v !== video.current || (e instanceof DOMException && e.name === "AbortError")) return;
       setPlaying(-1);
       setClipError(true);
     }
@@ -118,7 +134,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
         state={
           busy ? "working" : error ? "error" : cues.length ? "success" : "idle"
         }
-        error={error ? "invalid-subtitle" : undefined}
+        error={error ? (file ? "invalid-subtitle" : "missing-subtitle") : undefined}
       >
         {!cues.length ? (
           <>
@@ -207,6 +223,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
                         <button
                           type="button"
                           className="quiet"
+                          aria-pressed={playing === i}
                           onClick={() => play(i)}
                         >
                           {playing === i ? t.pause : t.play}
@@ -219,9 +236,9 @@ export function CueSheet({ t }: { t: UiStrings }) {
                 {clip && (
                   <video
                     ref={video}
-                    src={clip}
+                    playsInline
                     preload="metadata"
-                    onPause={() => setPlaying(-1)}
+                    onPause={(event) => { if (event.currentTarget.paused) setPlaying(-1); }}
                     onEnded={() => setPlaying(-1)}
                     onTimeUpdate={() => {
                       const v = video.current;
@@ -236,11 +253,12 @@ export function CueSheet({ t }: { t: UiStrings }) {
                 )}
                 {clipError && <p role="alert">{t.clipError}</p>}
                 <div className="sheet-actions">
-                  <PrimaryAction onClick={download}>
+                  <PrimaryAction data-shipsite-export="txt" onClick={download}>
                     {t.exportSheet}
                   </PrimaryAction>
                   <button
                     className="ss-secondary"
+                    data-shipsite-export="print"
                     onClick={() => window.print()}
                   >
                     {t.print}
@@ -249,6 +267,8 @@ export function CueSheet({ t }: { t: UiStrings }) {
                     className="quiet"
                     onClick={() => {
                       video.current?.pause();
+                      setPlaying(-1);
+                      setClipError(false);
                       setSheet(false);
                     }}
                   >
@@ -292,6 +312,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
               className="quiet"
               onClick={() => {
                 reset(null);
+                if (clipInput.current) clipInput.current.value = "";
                 setClip("");
               }}
             >
@@ -305,6 +326,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
             {t.clip}
             <input
               type="file"
+              ref={clipInput}
               data-tool-input="clip"
               accept="audio/*,video/*"
               onChange={(e) => {

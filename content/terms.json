@@ -1,0 +1,66 @@
+{
+  "title": "Youtube Language Learning Transcript Tool Terms of Use",
+  "description": "The rules for using the site: bring subtitle files you may use, keep exports for personal study, and how plans, accounts and changes work.",
+  "h1": "Terms of use",
+  "heroText": "These terms cover how you may use Youtube Language Learning Transcript Tool, a site that turns subtitle files into practice material. By using it you agree to them. The site is independent and not affiliated with YouTube or any video owner.",
+  "ctas": [
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "your-files",
+      "title": "Your files and content",
+      "body": "You are responsible for the material you open in the [practice tool](/) and for how you use the resulting worksheet.",
+      "items": [
+        {
+          "title": "Permission to practise",
+          "body": "Choose SRT or WebVTT subtitles and an optional audio or video file that you made or have permission to use. The tool does not retrieve material from YouTube."
+        },
+        {
+          "title": "Rights in the words",
+          "body": "Selecting a few lines for practice does not give you rights to the transcript. Keep your worksheet for personal study unless you also have permission to share or teach from it."
+        }
+      ]
+    },
+    {
+      "id": "accounts-plans",
+      "title": "Accounts and plans",
+      "body": "The tool is free to use in your browser. You do not need to create an account, give us your email or enter payment details.",
+      "items": [
+        {
+          "title": "Future plans",
+          "body": "The [pricing page](/pricing/) describes planned options. They are not subscriptions you can buy today. See the [refund policy](/refund/) if you have a question about a charge."
+        },
+        {
+          "title": "Fair use",
+          "body": "Do not interfere with the service, misuse the contact form or use the site for unlawful material."
+        }
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Accuracy and changes",
+      "body": "We provide the tool as it is. The quality of the practice material depends on the files you choose.",
+      "items": [
+        {
+          "title": "Check the recording",
+          "body": "The worksheet keeps the times in your subtitles. Check the words and timing against the same version of the recording before relying on them."
+        },
+        {
+          "title": "Updates to these terms",
+          "body": "We will publish any changes here. If a rule is unclear, ask us through the [contact page](/contact/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of use",
+    "url": "https://site.example/terms/"
+  }
+}

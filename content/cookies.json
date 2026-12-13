@@ -1,0 +1,55 @@
+{
+  "title": "Youtube Language Learning Transcript Tool Cookie Policy",
+  "description": "How your browser handles subtitles, recordings and worksheets, and what clearing site data removes.",
+  "h1": "Cookie policy",
+  "heroText": "Youtube Language Learning Transcript Tool uses a small amount of browser storage to run. This page lists what is stored and why, so you can decide what to allow.",
+  "ctas": [
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-we-store",
+      "title": "What stays in your browser",
+      "body": "The practice tool works without a login cookie. It does not use advertising cookies to follow you between sites.",
+      "items": [
+        {
+          "title": "Subtitle lines",
+          "body": "Your browser reads the SRT or WebVTT file you choose. The lines stay in the open page rather than in a cookie or a saved library."
+        },
+        {
+          "title": "Playback",
+          "body": "If you add a matching recording, your browser plays it from your device. A play position is not a bookmark you can reopen later."
+        },
+        {
+          "title": "Activity counts",
+          "body": "The site receives anonymous counts of actions such as starting a worksheet or encountering an error. A session identifier is not needed to count them."
+        }
+      ]
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "You can block cookies or remove site data from your browser settings.",
+      "items": [
+        {
+          "title": "Keeping a worksheet",
+          "body": "Print before refreshing or leaving the page. Clearing cookies does not remove your original media, subtitles or copies you saved yourself."
+        },
+        {
+          "title": "Removing a message",
+          "body": "Clearing browser data does not delete a message you sent us. See the [privacy policy](/privacy/) or use the [contact form](/contact/) for help."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie policy",
+    "url": "https://site.example/cookies/"
+  }
+}

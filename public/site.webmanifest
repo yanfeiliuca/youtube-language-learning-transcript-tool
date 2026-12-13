@@ -1,0 +1,16 @@
+{
+  "name": "Youtube Language Learning Transcript Tool",
+  "short_name": "Youtube Language Learnin",
+  "description": "Import an SRT or VTT file, practice the lines you choose, and export a worksheet. Files stay on your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7faf5",
+  "theme_color": "#f7faf5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

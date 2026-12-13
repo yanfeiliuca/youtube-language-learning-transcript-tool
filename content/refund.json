@@ -1,0 +1,55 @@
+{
+  "title": "Youtube Language Learning Transcript Tool Refund Policy",
+  "description": "What to check if you see a charge while using the free subtitle practice tool, and how to ask for help.",
+  "h1": "Refund and cancellation",
+  "heroText": "The practice tool is free. We do not take payments or offer subscriptions at this time.",
+  "ctas": [
+    {
+      "label": "Ask about a charge",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Do I need to cancel?",
+      "body": "There is no renewal to stop. Free practice never converts into a paid membership.",
+      "items": [
+        {
+          "title": "Ending a session",
+          "body": "Close the tab when you finish. Print the worksheet first if you need it later, as we do not keep a copy for you."
+        },
+        {
+          "title": "Future plans",
+          "body": "The Plus and Pro options on the [pricing page](/pricing/) are previews only. Viewing a plan does not place an order or start a trial."
+        }
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "Checking an unexpected charge",
+      "body": "A payment for a video, captions or another learning service must be reviewed by the seller on your receipt.",
+      "items": [
+        {
+          "title": "Check the name",
+          "body": "Compare the merchant on the receipt with the description on your statement. If you do not recognise the transaction, contact your payment provider promptly."
+        },
+        {
+          "title": "What to send us",
+          "body": "If a receipt names this site, tell us the merchant name, date, currency and amount. Never include card numbers, banking credentials or a full statement."
+        },
+        {
+          "title": "How we respond",
+          "body": "We review each report individually and reply to the address you provide. We cannot reverse a transaction made with another service."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund and cancellation",
+    "url": "https://site.example/refund/"
+  }
+}

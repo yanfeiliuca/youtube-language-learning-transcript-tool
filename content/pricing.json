@@ -1,0 +1,156 @@
+{
+  "title": "Youtube Language Learning Transcript Tool Pricing",
+  "description": "Compare the free subtitle practice tool with the planned Plus and Pro tiers. No account or payment is needed to use the tool today.",
+  "h1": "Pricing",
+  "heroText": "Make and print a practice worksheet for free. Plus and Pro are coming soon and are not available to buy.",
+  "ctas": [
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Study plans",
+      "body": "Start with your own captions. The planned upgrades focus on saving lessons between sessions.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "Open SRT or WebVTT captions, practise lines with your recording and print a worksheet. No registration or card needed."
+        },
+        {
+          "title": "Plus",
+          "body": "Keep a personal library and get reminders to review. Planned monthly rate: $2 for the first month for new customers, then $6 a month."
+        },
+        {
+          "title": "Plus yearly",
+          "body": "Yearly: $5 a month, billed as $60 a year. Save 17%."
+        },
+        {
+          "title": "Pro",
+          "body": "Build longer sets for classes and share them with learners. Planned monthly rate: $12 a month."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "Yearly: $10 a month, billed as $120 a year. Save 17%."
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "Planned library limits",
+      "body": "Compare the space for saved work, review prompts and sharing in the two proposed plans.",
+      "table": {
+        "caption": "Plus and Pro limits",
+        "columns": [
+          "Limit",
+          "Plus",
+          "Pro"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Saved sets",
+              "100",
+              "500"
+            ],
+            "status": "working",
+            "recordKey": "saved-sets",
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Reminder emails per month",
+              "30",
+              "150"
+            ],
+            "status": "working",
+            "recordKey": "reminders",
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Clips per set",
+              "20",
+              "50"
+            ],
+            "status": "working",
+            "recordKey": "clips",
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Share links",
+              "Not included",
+              "20"
+            ],
+            "status": "working",
+            "recordKey": "share-links",
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://site.example/pricing/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "trust",
+      "title": "Keeping your free worksheet",
+      "body": "Print your selection before closing the tab. You can also choose Save as PDF if your browser offers it in the print dialog."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is free practice a trial?",
+      "answer": "No. It has no renewal date and does not turn into a subscription. There is nothing to cancel."
+    },
+    {
+      "question": "Can I reopen a lesson?",
+      "answer": "Keep your original subtitle file. You can import it again and choose a different passage, but the free tool does not store your previous selections."
+    },
+    {
+      "question": "Do I need a plan to practise with audio?",
+      "answer": "No. Add a matching recording from your device to hear a timed line. The recording must match the version of the video that the subtitle file was made for."
+    },
+    {
+      "question": "What if I see a charge?",
+      "answer": "We are not taking payments. Check the merchant on your receipt and see the [refund policy](/refund/) for help with an unfamiliar charge."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Youtube Language Learning Transcript Tool Pricing",
+        "url": "https://site.example/pricing/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Write through the contact page from the email on your membership, and we will stop the renewal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I keep access after cancelling?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Paid features stay on until the end of the period you already paid for."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

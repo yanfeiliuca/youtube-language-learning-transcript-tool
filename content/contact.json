@@ -1,0 +1,69 @@
+{
+  "title": "Contact Youtube Language Learning Transcript Tool",
+  "description": "Write to the owner through the message form: a wrong result, a missing feature, a billing question or a privacy request. Say what to include so we can act on it.",
+  "h1": "Contact us",
+  "heroText": "Use the message form on this page to reach the person who runs Youtube Language Learning Transcript Tool. Tell us what happened and what you expected, and we will reply to the email you give in the form.",
+  "ctas": [
+    {
+      "label": "Write your message",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to include",
+      "body": "A time range is often enough to explain a problem. Leave out private dialogue, recordings and payment details.",
+      "items": [
+        {
+          "title": "A missing or mistimed line",
+          "body": "Tell us whether you opened SRT or WebVTT, which browser you used and where the cue starts and ends. If the printed page looks different from the screen, describe both."
+        },
+        {
+          "title": "A feature request",
+          "body": "Describe the exercise you wanted to do. For example, did you want to repeat the same phrase several times or compare the lines you chose with an earlier worksheet?"
+        },
+        {
+          "title": "A billing question",
+          "body": "We do not sell subscriptions today. If you see an unfamiliar payment, read the [refund policy](/refund/) for details to check before writing."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Give the approximate date of your earlier message and the email address you sent it with. Tell us whether you want a copy or deletion. See our [privacy policy](/privacy/) for what we store."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-do",
+      "title": "When to ask the video owner",
+      "body": "We can help with the practice tool, but we do not manage videos or accounts on YouTube.",
+      "items": [
+        {
+          "title": "Getting subtitles",
+          "body": "Ask the creator for a subtitle file and permission to use it. We cannot extract captions from a link or unlock a restricted video."
+        },
+        {
+          "title": "Errors in the recording",
+          "body": "If a line is already wrong in the source file, contact the person who made the captions. The tool keeps their timing and words."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "One last check",
+      "body": "Check your reply address before sending so we can follow up."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Youtube Language Learning Transcript Tool",
+    "url": "https://site.example/contact/"
+  }
+}

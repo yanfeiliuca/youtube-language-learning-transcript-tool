@@ -1,0 +1,804 @@
+{
+  "title": "YouTube Language Learning Transcript Tool: Practice SRT Lines",
+  "description": "Import an SRT or VTT file, practice the lines you choose, and export a worksheet. Files stay on your device.",
+  "brandName": "Youtube Language Learning Transcript Tool",
+  "domain": "youtube-language-learning-transcript-tool.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "YouTube Language Learning Transcript Tool: Free SRT Practice",
+      "description": "Free tool: import an SRT or WebVTT subtitle file, pick the lines to shadow and export a timed practice worksheet. No extension; your file stays on your device.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Practice tool",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "697138e6b0081346b01e605c46e290653c7b5a4bc00695ed97de548bca85822d",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:11688d89905938f55c3b3d3083dbc70575979cd112393c8801116ae125281c1a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | Youtube Language Learning Transcript Tool",
+      "description": "What the tool handles, where it runs, what the sign-in and checkout records hold, and how to ask us to delete your data.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d133ec3f3c226e0af23e1fbda879830b2836bc7701b97e203d21d4776499c837",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:0286f9f4214d8970c9a6cf62f226730002dcf9de5dc25cd47162890b81652536",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Youtube Language Learning Transcript Tool",
+      "description": "Write to the owner through the message form: a wrong result, a missing feature, a billing question or a privacy request. Say what to include so we can act on it.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact Youtube Language Learning Transcript Tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "5b71857a8280c8fe789b261c218138212496242ebead65004c4010adc7771ab9",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:5fa6229788589dbf45093532320ac4a4c8dd0a06840bd25100665debab41de9a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Youtube Language Learning Transcript Tool Pricing",
+      "description": "Start free, then pick Plus or Pro to save more study sets, clips and reminder emails. Monthly or yearly billing, cancel anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Youtube Language Learning Transcript Tool Pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "0d3e81059dcb8cdd89349d24cefc43114e82164f6e9aaf154f45cd496af69ec6",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:063022862b12dc5ce18078b45cc8bf523d27d73daab28494d3da12276dd4aa2d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Youtube Language Learning Transcript Tool Terms of Use",
+      "description": "The rules for using the site: bring subtitle files you may use, keep exports for personal study, and how plans, accounts and changes work.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Youtube Language Learning Transcript Tool Terms of Use",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "defd14543cd16bf1d28b5d32f0d08a9104f3f839f4834e31b11ea7c0aa0357d1",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:113a839f2465114c9ace17393a96be4eb52cbeeb8d39b7f124fe32ceefe2350d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Youtube Language Learning Transcript Tool Cookie Policy",
+      "description": "Which cookies and browser storage the site uses to keep you signed in, count daily free uses and remember settings.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Youtube Language Learning Transcript Tool Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1ff54f272cdfafcf3ee546b254b075f87d3f8941f37a54081b2702de7965a7d5",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:13a5eaba92d1394364a86a473c07a922671d2693958f097c697355df919134c3",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Youtube Language Learning Transcript Tool Refund Policy",
+      "description": "How cancelling works, what you keep after you cancel, and how to ask for a refund on a Plus or Pro plan.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Youtube Language Learning Transcript Tool Refund Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "be221bcb5cd36736ef26426e7b81ae3928c185cc1c6dd049dcb6092ce00227f8",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:2088276308114ffeb05b6a06c3cd6d8b0b4ba648856f3eab4ca3db111e99b94c",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-12"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Practice tool",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#f7faf5",
+    "surface": "#d5eea8",
+    "text": "#142e25",
+    "accent": "#19543e",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "responsive",
+    "motionMotifs": [],
+    "typeScale": 1.3,
+    "headingWeight": 650,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#f7faf5",
+      "surface": "#d5eea8",
+      "text": "#142e25",
+      "accent": "#19543e",
+      "secondary": "#536a5f",
+      "gradient": {
+        "angle": 150,
+        "from": "#dce6df",
+        "to": "#b4c8be"
+      },
+      "font": "'Public Sans', Arial, sans-serif",
+      "headingFont": "'Barlow Semi Condensed', Arial, sans-serif"
+    },
+    "variantDefaults": {},
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every line keeps its place",
+      "lede": "Choose lines from your subtitle file and keep a practice sheet with the times to find them again."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "paired times under the spoken line",
+          "capability": "cue-sheet"
+        },
+        {
+          "type": "prose",
+          "source": "import-and-timestamps"
+        },
+        {
+          "type": "steps",
+          "source": "practice-and-export"
+        },
+        {
+          "type": "prose",
+          "source": "limits"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "compare",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "source": "trust"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "working data-shipsite-contact form with delivery status"
+          },
+          {
+            "type": "prose",
+            "source": "what-to-write"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-cannot-do"
+          },
+          {
+            "type": "actions",
+            "source": "closing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "data-we-handle"
+          },
+          {
+            "type": "prose",
+            "source": "processors"
+          },
+          {
+            "type": "prose",
+            "source": "cookies-rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "your-files"
+          },
+          {
+            "type": "prose",
+            "source": "accounts-plans"
+          },
+          {
+            "type": "prose",
+            "source": "changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-store"
+          },
+          {
+            "type": "prose",
+            "source": "your-choices"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "cancelling"
+          },
+          {
+            "type": "prose",
+            "source": "refunds"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "paired times under the spoken line",
+            "capability": "cue-sheet"
+          },
+          {
+            "type": "prose",
+            "source": "import-and-timestamps"
+          },
+          {
+            "type": "steps",
+            "source": "practice-and-export"
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "closing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "cue-sheet",
+      "title": "Subtitle practice worksheet",
+      "jtbd": "Read SRT or WebVTT locally, show each cue verbatim with original start and end times, let the learner choose cues via [data-cue], practise and mark them done, then print or download only the selected lines with times and blank review prompt",
+      "inputs": [
+        {
+          "id": "subtitle",
+          "kind": "file",
+          "label": "Subtitle file",
+          "required": true,
+          "typical": {
+            "kind": "document",
+            "profile": "A UTF-8 SRT or WebVTT lesson with tens to hundreds of timed cues, typically a few kilobytes to hundreds of kilobytes."
+          }
+        },
+        {
+          "id": "clip",
+          "kind": "file",
+          "label": "Local practice clip",
+          "required": true,
+          "typical": {
+            "kind": "video",
+            "profile": "A locally held lesson clip, typically minutes of MP4 video."
+          }
+        }
+      ],
+      "output": {
+        "label": "Practice worksheet",
+        "description": "Selectable original cues, original timestamp pairs, optional local interval playback, completion ticks and a printable, downloadable worksheet with blank review prompts."
+      },
+      "acceptance": [
+        {
+          "id": "chosen-line",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "00:00:01,500"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Try again."
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "click",
+              "target": "[data-cue]",
+              "nth": 0
+            },
+            {
+              "do": "click",
+              "target": "Practise selected lines"
+            },
+            {
+              "do": "click",
+              "target": "Mark practised"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-worksheet]",
+              "contains": "Take your time."
+            }
+          ],
+          "files": {
+            "subtitle": {
+              "name": "lesson.srt",
+              "mimeType": "text/plain",
+              "base64": "MQowMDowMDowMCwwMDAgLS0+IDAwOjAwOjAxLDUwMApUYWtlIHlvdXIgdGltZS4KCjIKMDA6MDA6MDEsNTAwIC0tPiAwMDowMDowMywwMDAKVHJ5IGFnYWluLg=="
+            }
+          }
+        },
+        {
+          "id": "vtt-local",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Take your time."
+            },
+            {
+              "kind": "contains",
+              "value": "00:00:01.500"
+            }
+          ],
+          "files": {
+            "subtitle": {
+              "name": "lesson.vtt",
+              "mimeType": "text/vtt",
+              "base64": "V0VCVlRUCgowMDowMDowMC4wMDAgLS0+IDAwOjAwOjAxLjUwMApUYWtlIHlvdXIgdGltZS4="
+            },
+            "clip": {
+              "name": "shipsite-test-video.mp4",
+              "mimeType": "video/mp4",
+              "base64": "AAAAGGZ0eXBpc29t"
+            }
+          }
+        },
+        {
+          "id": "invalid",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "No timed lines found. Choose another SRT or VTT file."
+            }
+          ],
+          "files": {
+            "subtitle": {
+              "name": "broken.srt",
+              "mimeType": "text/plain",
+              "base64": "YmFk"
+            }
+          },
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "No cue text, filename or media leaves this browser during practice, including through analytics."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "text-transform"
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "090f043ba70b65284406b15acb6049ff79ee2cdd881619864669f9d0a5f848d7",
+  "assetPlan": [
+    {
+      "path": "/images/entities/saved-sets.svg",
+      "subject": "Saved sets",
+      "purpose": "",
+      "alt": "Saved sets",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "saved-sets",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/reminders.svg",
+      "subject": "Reminder emails per month",
+      "purpose": "",
+      "alt": "Reminder emails per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "reminders",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/clips.svg",
+      "subject": "Clips per set",
+      "purpose": "",
+      "alt": "Clips per set",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "clips",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/share-links.svg",
+      "subject": "Share links",
+      "purpose": "",
+      "alt": "Share links",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "share-links",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#F7FAF5;--surface:#D5EEA8;--surface-alt:#fff;--text:#142E25;--accent:#19543E;--on-accent:#fff;--line:#536A5F;--radius:8px}body{background:var(--background);color:var(--text);font-family:'Public Sans',Arial,sans-serif;line-height:1.55}h1,h2,h3{font-family:'Barlow Semi Condensed',Arial,sans-serif;letter-spacing:-.025em;text-wrap:balance}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-drop{border:2px dashed var(--line);background:var(--surface)}.ss-drop:hover,.ss-drop.is-dragover{background:#C4E291;border-style:solid}.ss-primary{background:var(--accent);color:white;border-radius:6px}.ss-primary:hover{background:#12422F}.ss-primary:active{background:#092E20}.ss-primary[aria-disabled=true],.ss-primary:disabled{background:#B4C9B7;color:#233A2C}.ss-secondary{background:white;border:2px solid var(--line);color:var(--text)}.ss-secondary:hover{background:#DEF0D1}.ss-secondary:active{background:#BCD5BA}:focus-visible{outline:3px solid #19543E;outline-offset:3px}input,textarea,select{border:2px solid var(--line);accent-color:var(--accent)}time,td{font-variant-numeric:tabular-nums}[data-worksheet]{animation:arrive .16s ease-out}@keyframes arrive{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "cue-sheet"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;700&display=swap"
+  ],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Practice",
+      "links": [
+        {
+          "label": "Practice tool",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact us",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "An independent practice tool, not affiliated with YouTube."
+}

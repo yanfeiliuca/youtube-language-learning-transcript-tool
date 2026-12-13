@@ -1,0 +1,62 @@
+{
+  "title": "Privacy Policy | Youtube Language Learning Transcript Tool",
+  "description": "How local subtitle practice works, what happens to contact messages and how to request deletion.",
+  "h1": "Privacy policy",
+  "heroText": "Your subtitle files are read in your own browser while you practise. This page lists what the site handles beyond that and how long it stays. See the [practice tool](/) for what it does.",
+  "ctas": [
+    {
+      "label": "Back to the practice tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "data-we-handle",
+      "title": "Data we handle",
+      "body": "Free practice needs no account or payment. We do not ask for an email address to open a transcript.",
+      "items": [
+        {
+          "title": "Your practice session",
+          "body": "The browser holds your cues, selections and any matching recording while you work. Closing the tab ends the session. A copy you save through the print dialog stays wherever you put it."
+        },
+        {
+          "title": "Contact messages",
+          "body": "When you write to us, we store your email, message, any name you give and the time you sent it. We use these details to respond and keep the correspondence unless you ask us to delete it."
+        },
+        {
+          "title": "Abuse prevention",
+          "body": "To limit repeated submissions, we briefly count messages using a code derived from the network address and the current minute. Older counters are cleared as new messages arrive."
+        }
+      ]
+    },
+    {
+      "id": "processors",
+      "title": "Who processes it",
+      "body": "Cloudflare delivers these pages and hosts the database for messages and anonymous activity counts. Those counts help us spot problems such as failed imports. They do not identify individual learners."
+    },
+    {
+      "id": "cookies-rights",
+      "title": "Cookies and your rights",
+      "body": "Read the [cookie policy](/cookies/) to see what your browser keeps. To ask for access to a message or to have it deleted, use the [contact form](/contact/) and include the original reply address. This site is independent of YouTube."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy policy",
+    "author": {
+      "@type": "Organization",
+      "name": "Youtube Language Learning Transcript Tool"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Youtube Language Learning Transcript Tool"
+    }
+  }
+}

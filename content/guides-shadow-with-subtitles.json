@@ -1,0 +1,29 @@
+{
+  "title": "Shadowing With Subtitles: A Short Practice Session",
+  "description": "Practice shadowing with your own subtitle file: listen, speak just behind the audio, then cover the text and replay your timed worksheet the next day.",
+  "h1": "Shadowing with subtitles: a short practice session",
+  "heroText": "Take a subtitle file you’re authorized to use and the matching audio. Pick a short exchange, practice saying it just behind the speakers, and save the timestamps so you can find the same exchange tomorrow.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "worked-example",
+      "title": "Read the cues, then mark what you hear",
+      "body": "Here’s a short exchange in the practice worksheet’s timed-line format:\n\n> 00:01–00:03 I missed the bus.  \n> 00:04–00:06 I'll walk instead.\n\nKeep the worksheet lines as they are and write your practice marks underneath:\n\n> Stress: I missed the **BUS**.  \n> Stress: I'll **WALK** instead.  \n> Pause: I missed the bus. / \n\nThe capitals and slash are practice marks, not directions from the subtitle file. The capitals suggest words to give more weight; the slash marks a pause after “bus.” Listen for the speaker’s actual emphasis before you settle on either stress mark. If “missed” stands out more than “bus,” move the mark to “missed.” A stressed word might be longer or change pitch without getting much louder, so don’t assume you need to punch it out.\n\nThe two time ranges tell you where the captions appear. They don’t tell you exactly when a voice stops or the next one begins. The speaker may finish “bus” before the first caption disappears, or the next voice may come in sooner than you expect from reading the lines. Use the recording to judge how much space belongs between the sentences.\n\nThink of the marks as reminders for your voice, not edits to the dialogue. If the speaker runs the words together in “I'll walk instead,” keep that flow rather than separating every word just because there are spaces on the page."
+    },
+    {
+      "id": "guided-repetition",
+      "title": "Listen, shadow, then cover the text",
+      "body": "Play the exchange without speaking. Notice how the opening words lead into the strongest beat of each line. Give your attention to the voices rather than trying to read ahead and predict when they’ll start.\n\nReplay with the text visible. Let the speaker get a little ahead, then come in while the audio is still going. You’re following the voice, not reading in unison or waiting for the whole sentence to end. Keep the text in view as a backup if you miss a word.\n\nNow cover the text and check your entry and pause by ear. If you start before the voice or fill the silence between lines, you’ll hear the difference. If you lose the rhythm, shorten the exercise to one phrase, such as “I missed the bus,” and stay with that phrase until you can follow its beat."
+    },
+    {
+      "id": "make-your-worksheet",
+      "title": "Make your own timed worksheet",
+      "body": "[Open the practice tool](/).\n\nImport your SRT or WebVTT subtitle file, select the lines in your exchange, and export a timed practice worksheet. The worksheet contains the selected lines and their timestamps. The tool processes subtitles on your device. Play the original video in its own player and use that player’s seek bar to reach the exchange.\n\nIf you’re checking a file before importing it, the [Library of Congress format description](https://www.loc.gov/preservation/digital/formats/fdd/fdd000569.shtml) shows the numbered caption blocks used by the first format. The [W3C specification](https://www.w3.org/TR/webvtt1/) describes the `WEBVTT` header and how cue timing lines are written in the second."
+    },
+    {
+      "id": "review",
+      "title": "Return to the exchange tomorrow",
+      "body": "The next day, use the worksheet timestamps to find the same lines. Cover the dialogue before you press play, leaving the times visible if you need them. Listen to the exchange, then shadow it on the replay without uncovering the words. Compare where you stopped speaking with where the speaker paused. Did you finish the first line early and leave a longer gap, or were you still speaking when the reply began?\n\nWrite down one timing adjustment for the next pass. For example, if your first line ran into the reply, note “finish ‘bus’ sooner.” Give that change your attention on the next replay rather than trying to fix every difference at once."
+    }
+  ]
+}

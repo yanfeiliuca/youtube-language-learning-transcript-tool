@@ -207,6 +207,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-12"
+    },
+    {
+      "path": "/guides/shadow-with-subtitles/",
+      "contentKey": "guides-shadow-with-subtitles",
+      "role": "guide",
+      "title": "Shadowing With Subtitles: A Short Practice Session",
+      "description": "Practice shadowing with your own subtitle file: listen, speak just behind the audio, then cover the text and replay your timed worksheet the next day.",
+      "index": true,
+      "navLabel": "Shadowing guide",
+      "lastModified": "2026-12-13",
+      "canonical": "/guides/shadow-with-subtitles/"
     }
   ],
   "nav": [
@@ -657,14 +668,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -769,6 +772,10 @@
           "href": "/"
         },
         {
+          "label": "Shadowing guide",
+          "href": "/guides/shadow-with-subtitles/"
+        },
+        {
           "label": "Pricing",
           "href": "/pricing/"
         },
@@ -800,5 +807,13 @@
       ]
     }
   ],
-  "footerNote": "An independent practice tool, not affiliated with YouTube."
+  "footerNote": "An independent practice tool, not affiliated with YouTube.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  }
 }

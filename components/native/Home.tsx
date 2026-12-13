@@ -12,6 +12,7 @@ export default function Home({ content, config, route }: NativeRouteProps) {
     const items = (s.steps || s.items || []).map(x => ({title:x.title,text:x.body}));
     return <Section key={s.id} id={s.id} title={s.title} lead={s.body} band={!!s.steps}>
       <Points ordered={!!s.steps} items={items} />
+      {s.id === 'practice-and-export' && <p><a href="/guides/shadow-with-subtitles/">Shadowing with subtitles: a short practice session</a></p>}
     </Section>;
   });
   const questions = content.faq?.length ? <Section key="questions" title={t.faqTitle}><Faq items={content.faq} /></Section> : null;

@@ -59,8 +59,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
   }
   async function load() {
     if (!file) {
-      setError(t.missing);
-      pick.current?.focus();
+      pick.current?.click();
       return;
     }
     if (busy) return;
@@ -186,7 +185,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
             )}
             <PrimaryAction
               data-tool-primary
-              aria-disabled={!file || busy}
+              aria-disabled={busy}
               aria-busy={busy}
               onClick={load}
             >

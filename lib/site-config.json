@@ -808,6 +808,7 @@
     }
   ],
   "footerNote": "An independent practice tool, not affiliated with YouTube.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -816,6 +817,5 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "googleSiteVerification": "w6RN8ib1Ski8g_D-6GO2QKtz50I6zq9fu0p58E85RkQ"
 }

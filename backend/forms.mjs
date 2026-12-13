@@ -15,6 +15,7 @@ export async function submit(request,env) {
  if(pathname==='/api/_site/events') {
   if(typeof body.name!=='string'|| !/^[a-z][a-z0-9_]{1,39}$/.test(body.name) || ['checkout_started','checkout_completed','purchase','refund'].includes(body.name))return respond(400);
   const props=Object.fromEntries(Object.entries(body.props||{}).filter(([k,v])=>tags.has(k)&&(['boolean','number'].includes(typeof v)||typeof v==='string'&&/^[a-zA-Z0-9_.:-]{1,80}$/.test(v))));
+  if(body.name==='page_view' && body.props?.entrance===true) props.entrance=true;
   await env.DB.prepare('INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES(?,?,?,?,?,?)').bind(id('evt_'),body.name,path,JSON.stringify(props),now,'').run();
  }else{
   const email=String(body.email||'').trim(), message=String(body.message||'').trim(),name=String(body.name||'').trim();

@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { ToolFrame, Dropzone, PrimaryAction } from "../Layout";
 import { parseCues, type Cue } from "../../lib/cue-parser";
 import type { UiStrings } from "../../lib/ui-strings";
@@ -9,6 +10,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
     [chosen, setChosen] = useState<number[]>([]),
     [done, setDone] = useState<number[]>([]),
     [sheet, setSheet] = useState(false),
+    [generated, setGenerated] = useState(false),
     [error, setError] = useState(""),
     [busy, setBusy] = useState(false),
     [over, setOver] = useState(false),
@@ -52,6 +54,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
     setError("");
     setCues([]);
     setSheet(false);
+    setGenerated(false);
     setChosen([]);
     setDone([]);
     setClipError(false);
@@ -64,8 +67,11 @@ export function CueSheet({ t }: { t: UiStrings }) {
     }
     if (busy) return;
     const n = ++job.current;
-    setBusy(true);
-    setError("");
+    // Commit the start before even an immediately resolved local read.
+    flushSync(() => {
+      setBusy(true);
+      setError("");
+    });
     try {
       const text = await file.text();
       if (n === job.current) setCues(parseCues(text));
@@ -126,14 +132,12 @@ export function CueSheet({ t }: { t: UiStrings }) {
       data-tool="cue-sheet"
       data-capability="text-transform"
       data-operation="text-transform"
+      data-state={error ? "error" : generated ? "success" : busy || cues.length ? "working" : "idle"}
+      data-error={error ? "invalid_subtitle" : undefined}
     >
       <ToolFrame
         id="cue-sheet"
         label={t.worksheet}
-        state={
-          busy ? "working" : error ? "error" : cues.length ? "success" : "idle"
-        }
-        error={error ? (file ? "invalid-subtitle" : "missing-subtitle") : undefined}
       >
         {!cues.length ? (
           <>
@@ -297,11 +301,12 @@ export function CueSheet({ t }: { t: UiStrings }) {
                 </div>
                 <PrimaryAction
                   aria-disabled={!chosen.length}
-                  onClick={() =>
-                    chosen.length
-                      ? setSheet(true)
-                      : result.current?.querySelector("input")?.focus()
-                  }
+                  onClick={() => {
+                    if (!chosen.length) return result.current?.querySelector("input")?.focus();
+                    setSheet(true);
+                    // Editing the same worksheet is not another import.
+                    setGenerated(true);
+                  }}
                 >
                   {chosen.length ? t.practise : t.selectFirst}
                 </PrimaryAction>

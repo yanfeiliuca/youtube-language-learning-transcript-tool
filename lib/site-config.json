@@ -817,5 +817,11 @@
       "payment_platform"
     ]
   },
+  "analyticsTags": {
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "transcripttutor.com"
+    }
+  },
   "googleSiteVerification": "w6RN8ib1Ski8g_D-6GO2QKtz50I6zq9fu0p58E85RkQ"
 }

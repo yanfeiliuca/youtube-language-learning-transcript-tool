@@ -14,7 +14,7 @@
     {
       "id": "plans",
       "title": "Study plans",
-      "body": "Start with your own captions. The planned upgrades focus on saving lessons between sessions.",
+      "body": "Start with your own captions. The planned upgrades focus on saving lessons between sessions. Save 17% on Plus or Pro with yearly billing compared with the regular monthly rate.",
       "items": [
         {
           "title": "Free",
@@ -26,7 +26,7 @@
         },
         {
           "title": "Plus yearly",
-          "body": "Yearly: $5 a month, billed as $60 a year. Save 17%."
+          "body": "Yearly: $5 a month, billed as $60 a year."
         },
         {
           "title": "Pro",
@@ -34,7 +34,7 @@
         },
         {
           "title": "Pro yearly",
-          "body": "Yearly: $10 a month, billed as $120 a year. Save 17%."
+          "body": "Yearly: $10 a month, billed as $120 a year."
         }
       ]
     },

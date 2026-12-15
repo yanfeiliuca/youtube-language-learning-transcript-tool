@@ -80,8 +80,8 @@
       "answer": "Only if you have them as an SRT or WebVTT file you are allowed to use. YouTube's own caption export needs edit rights on the video, according to its [developer documentation](https://developers.google.com/youtube/v3/docs/captions/download), so many learners use a file from a teacher or creator."
     },
     {
-      "question": "Can I view a video's transcript on YouTube itself?",
-      "answer": "Yes. YouTube shows a transcript beside many captioned videos, as its [Help Center](https://support.google.com/youtube/answer/15930243?hl=en) explains. That helps you find a line; this tool then turns lines you choose into a worksheet. This site is independent and not affiliated with YouTube."
+      "question": "Can I turn a copied YouTube transcript into a practice worksheet?",
+      "answer": "Not directly. You can [view a transcript on YouTube](https://support.google.com/youtube/answer/15930243?hl=en), but a copied line like “0:12 See you soon” gives only the start time. In an SRT file, look for a time range like “00:00:12,000 --> 00:00:14,500” above the sentence. Import the original SRT or WebVTT file to keep both times on your worksheet."
     },
     {
       "question": "Do I need to install anything?",

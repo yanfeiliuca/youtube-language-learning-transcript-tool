@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { track } from "../../lib/shipsite-events";
 import { flushSync } from "react-dom";
 import { ToolFrame, Dropzone, PrimaryAction } from "../Layout";
 import { parseCues, type Cue } from "../../lib/cue-parser";
@@ -20,6 +21,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
   const pick = useRef<HTMLInputElement>(null),
     clipInput = useRef<HTMLInputElement>(null),
     video = useRef<HTMLVideoElement>(null),
+    started = useRef(false),
     job = useRef(0),
     result = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
@@ -67,6 +69,9 @@ export function CueSheet({ t }: { t: UiStrings }) {
     }
     if (busy) return;
     const n = ++job.current;
+    // Report immediately: the observer fallback may not run before the tab closes.
+    track("task_start", started.current ? { retry: true } : {});
+    started.current = true;
     // Commit the start before even an immediately resolved local read.
     flushSync(() => {
       setBusy(true);
@@ -101,6 +106,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
     a.href = url;
     a.download = "practice-worksheet.txt";
     a.click();
+    track("export", { format: "txt" });
     setTimeout(() => URL.revokeObjectURL(url), 1500);
   }
   async function play(i: number) {
@@ -262,7 +268,10 @@ export function CueSheet({ t }: { t: UiStrings }) {
                   <button
                     className="ss-secondary"
                     data-shipsite-export="print"
-                    onClick={() => window.print()}
+                    onClick={() => {
+                      track("export", { format: "print" });
+                      window.print();
+                    }}
                   >
                     {t.print}
                   </button>
@@ -305,6 +314,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
                     if (!chosen.length) return result.current?.querySelector("input")?.focus();
                     setSheet(true);
                     // Editing the same worksheet is not another import.
+                    if (!generated) track("task_complete");
                     setGenerated(true);
                   }}
                 >

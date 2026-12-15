@@ -10,5 +10,5 @@ export function SiteHeader({config,currentPath}:{config:SiteConfig;route?:Route;
  return <><a className="skip" href="#main">{t.skip}</a><Header brand={<a href="/" className="wordmark"><img width="34" height="34" alt="" src={config.brandLogo ?? undefined}/>{config.brandName}</a>} links={config.nav.map(link=><a key={link.href} aria-current={active===link.href.replace(/\/$/, "")?'page':undefined} href={link.href}>{link.label}</a>)} menuLabel={t.menu}/></>;
 }
 export function SiteFooter({config}:{config:SiteConfig}){
- return <Footer smallprint={config.footerNote}><strong>{config.brandName}</strong>{(config.footerGroups ?? []).map((group,i)=><div className="foot-links" key={i}><strong>{group.title}</strong>{group.links.map(link=><a href={link.href} key={link.href}>{link.label}</a>)}</div>)}</Footer>
+ return <Footer smallprint={config.footerNote}><div className="foot-links"><strong>{config.brandName}</strong>{config.contactEmail && <a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a>}</div>{(config.footerGroups ?? []).map((group,i)=><div className="foot-links" key={i}><strong>{group.title}</strong>{group.links.map(link=><a href={link.href} key={link.href}>{link.label}</a>)}</div>)}</Footer>
 }

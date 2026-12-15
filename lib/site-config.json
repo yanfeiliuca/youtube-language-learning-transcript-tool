@@ -818,6 +818,8 @@
     ]
   },
   "analyticsTags": {
+    "ga4": "G-VL0C0Q3WXD",
+    "cloudflare": "cdaf9fec91464e6bb392f885c6733648",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "transcripttutor.com"

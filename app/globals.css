@@ -51,3 +51,5 @@
 .cue-row .quiet[aria-pressed=true]{background:#19543e;color:white;border-radius:6px;padding-inline:14px}
 .cue-row .quiet[aria-pressed=true]:hover{background:#123d2d}
 .cue-row .quiet[aria-pressed=true]:active{background:#09281b}
+
+.ss-lead, .ss-hero-lead, .ss-hero-intro > p { text-wrap: balance; font-size: var(--step-2); }

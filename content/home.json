@@ -14,7 +14,7 @@
     {
       "id": "import-and-timestamps",
       "title": "Import and timestamps",
-      "body": "Drop in an SRT or WebVTT file you are allowed to use. Every subtitle line appears with its start and end time, so you can find the sentence again in the original video.",
+      "body": "Drop in an SRT or WebVTT file you are allowed to use. Every subtitle line appears with its start and end time, so you can find the sentence again in the original video. If you use this YouTube language learning transcript tool with a different cut of the video, check the first timestamp before practicing.",
       "items": [
         {
           "title": "Plain text, exact times",
@@ -29,7 +29,7 @@
     {
       "id": "practice-and-export",
       "title": "Practice and export",
-      "body": "Choose only the lines worth repeating, say them along with the original audio, and tick each one off when it feels natural.",
+      "body": "Choose only the lines worth repeating, say them along with the original audio, and tick each one off when it feels natural. For a listening test, cover the words on the worksheet from this YouTube language learning transcript tool and use just the times as prompts.",
       "steps": [
         {
           "title": "Select your lines",

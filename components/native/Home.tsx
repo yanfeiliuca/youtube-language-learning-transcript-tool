@@ -10,7 +10,22 @@ export default function Home({ content, config, route }: NativeRouteProps) {
   const sections = content.sections.map(s => {
     if (s.id === 'closing') return <Closing key={s.id} id={s.id} title={s.title} line={s.body} action={action} />;
     const items = (s.steps || s.items || []).map(x => ({title:x.title,text:x.body}));
-    return <Section key={s.id} id={s.id} title={s.title} lead={s.body} band={!!s.steps}>
+    const example = s.id === 'import-and-timestamps' ? (
+      <div className="ss-scroll"><table>
+        <caption>Example subtitle cues</caption>
+        <thead><tr><th scope="col">Time</th><th scope="col">Line</th></tr></thead>
+        <tbody>
+          <tr><td>00:01–00:03</td><td>I missed the bus.</td></tr>
+          <tr><td>00:04–00:06</td><td>I'll walk instead.</td></tr>
+        </tbody>
+      </table></div>
+    ) : s.id === 'practice-and-export' ? (
+      <figure>
+        <img src="/images/selected-intervals.png" alt="Two intervals retain their positions when the other intervals are left out." />
+        <figcaption>Original cues above, selected cues below.</figcaption>
+      </figure>
+    ) : undefined;
+    return <Section aside={example} key={s.id} id={s.id} title={s.title} lead={s.body} band={!!s.steps}>
       <Points ordered={!!s.steps} items={items} />
       {s.id === 'practice-and-export' && <p><a href="/guides/shadow-with-subtitles/">Shadowing with subtitles: a short practice session</a></p>}
     </Section>;

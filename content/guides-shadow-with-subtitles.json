@@ -2,7 +2,7 @@
   "title": "Shadowing With Subtitles: A Short Practice Session",
   "description": "Practice shadowing with your own subtitle file: listen, speak just behind the audio, then cover the text and replay your timed worksheet the next day.",
   "h1": "Shadowing with subtitles: a short practice session",
-  "heroText": "Take a subtitle file you’re authorized to use and the matching audio. Pick a short exchange, practice saying it just behind the speakers, and save the timestamps so you can find the same exchange tomorrow.",
+  "heroText": "Let the speaker start, then join in while they’re still speaking. Use the subtitles and matching recording you have permission to use. For subtitle shadowing practice, pick a short exchange and save its timestamps so you can find it again tomorrow.",
   "ctas": [],
   "sections": [
     {
@@ -13,12 +13,12 @@
     {
       "id": "guided-repetition",
       "title": "Listen, shadow, then cover the text",
-      "body": "Play the exchange without speaking. Notice how the opening words lead into the strongest beat of each line. Give your attention to the voices rather than trying to read ahead and predict when they’ll start.\n\nReplay with the text visible. Let the speaker get a little ahead, then come in while the audio is still going. You’re following the voice, not reading in unison or waiting for the whole sentence to end. Keep the text in view as a backup if you miss a word.\n\nNow cover the text and check your entry and pause by ear. If you start before the voice or fill the silence between lines, you’ll hear the difference. If you lose the rhythm, shorten the exercise to one phrase, such as “I missed the bus,” and stay with that phrase until you can follow its beat."
+      "body": "Play the exchange without speaking. Notice how the opening words lead into the strongest beat of each line. Give your attention to the voices rather than trying to read ahead and predict when they’ll start.\n\nReplay the exchange with the subtitles visible.\n\nNow cover the text and check your entry and pause by ear. If you start before the voice or fill the silence between lines, you’ll hear the difference. If you lose the rhythm, shorten the exercise to one phrase, such as “I missed the bus,” and stay with that phrase until you can follow its beat."
     },
     {
       "id": "make-your-worksheet",
       "title": "Make your own timed worksheet",
-      "body": "[Open the practice tool](/).\n\nImport your SRT or WebVTT subtitle file, select the lines in your exchange, and export a timed practice worksheet. The worksheet contains the selected lines and their timestamps. The tool processes subtitles on your device. Play the original video in its own player and use that player’s seek bar to reach the exchange.\n\nIf you’re checking a file before importing it, the [Library of Congress format description](https://www.loc.gov/preservation/digital/formats/fdd/fdd000569.shtml) shows the numbered caption blocks used by the first format. The [W3C specification](https://www.w3.org/TR/webvtt1/) describes the `WEBVTT` header and how cue timing lines are written in the second."
+      "body": "[Open the practice tool](/).\n\nImport your SRT or WebVTT subtitle file, select the lines in your exchange, and export a timed practice worksheet. The worksheet includes each selected line, its start and end times, and space for review notes. The tool processes subtitles on your device. Play the original video in its own player and use that player’s seek bar to reach the exchange.\n\nIf you’re checking a file before importing it, the [Library of Congress format description](https://www.loc.gov/preservation/digital/formats/fdd/fdd000569.shtml) shows the numbered caption blocks used by the first format. The [W3C specification](https://www.w3.org/TR/webvtt1/) describes the `WEBVTT` header and how cue timing lines are written in the second."
     },
     {
       "id": "review",

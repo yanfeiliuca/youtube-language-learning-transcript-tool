@@ -14,7 +14,7 @@ function format(text: string) {
 export default function ShadowingGuide(props: NativeRouteProps) {
   return <Reading {...props}>
     {props.content.sections.map(section => {
-      const blocks = section.body?.split('\n\n') ?? [];
+      const blocks = section.body?.split(/\n{2,}/).flatMap(block => block.startsWith('> ') ? [block] : block.split(/\n+/)) ?? [];
       const lastQuote = blocks.reduce((last, block, i) => block.startsWith('> ') ? i : last, -1);
       const example = lastQuote < 0 ? undefined : <figure className="ss-flow">
         {blocks.slice(0, lastQuote + 1).map((block, i) => block.startsWith('> ') ? (
@@ -23,8 +23,16 @@ export default function ShadowingGuide(props: NativeRouteProps) {
           </blockquote>
         ) : <p key={i}>{format(block)}</p>)}
       </figure>;
-      return <Section key={section.id} id={section.id} title={section.title} aside={example} band={section.id === 'guided-repetition'}>
-        {blocks.slice(lastQuote + 1).map((block, i) => <p key={i}>{format(block)}</p>)}
+      return <Section key={section.id} id={section.id} title={section.title} band={section.id === 'guided-repetition'}>
+        {example ? <div className="ss-flow">
+          {example}
+          {blocks.slice(lastQuote + 1).map((block, i) => <p key={i}>{format(block)}</p>)}
+        </div> : <figure className="ss-scroll">
+          <table><tbody>{blocks.map((block, i) => <tr key={i}>
+            <th scope="row" className="align-top text-2">{i + 1}</th>
+            <td>{format(block)}</td>
+          </tr>)}</tbody></table>
+        </figure>}
         {section.id === 'make-your-worksheet' && <nav className="topics" aria-label="Related pages">
           <a href="/privacy/">Privacy</a>
           <a href="/contact/">Contact us</a>

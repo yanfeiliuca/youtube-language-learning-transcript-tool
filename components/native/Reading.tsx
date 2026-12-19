@@ -5,7 +5,7 @@ import type {NativeRouteProps} from './registry';
 export function links(text='') {return text.split(/(\[[^\]]+\]\(\/[^)]*\))/g).map((chunk,i)=>{const m=chunk.match(/^\[([^\]]+)\]\((\/[^)]*)\)$/);return m?<a key={i} href={m[2]}>{m[1]}</a>:chunk})}
 export function Reading({config,content,route,children,first}:{children:ReactNode;first?:ReactNode}&NativeRouteProps){
  return <><SiteHeader config={config} route={route}/><main id="main" className="reading">
- <Section level={1} title={content.h1} lead={links(content.heroText)} className={route.path === '/guides/shadow-with-subtitles/' || content.sections.some(s=>s.id==="plans")?"policy-top [&_h1]:text-5":"policy-top"}>
+ <Section level={1} title={content.h1} lead={links(content.heroText)} className={route.path === '/privacy/' || route.path === '/guides/shadow-with-subtitles/' || content.sections.some(s=>s.id==="plans")?"policy-top [&_h1]:text-5":"policy-top"}>
  {config.contactEmail && ["/contact/", "/terms/", "/privacy/", "/cookies/", "/refund/"].includes(route.path) && (
    <p>Email: <a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a></p>
  )}

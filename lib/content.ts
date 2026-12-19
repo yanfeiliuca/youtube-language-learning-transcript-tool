@@ -180,7 +180,8 @@ export function sanitizePageContent(page: PageContent): PageContent {
     sections: (page.sections ?? []).map((section) => ({
       ...section,
       title: sanitizeHeading(section.title) || "Overview",
-      body: sanitizeProse(section.body),
+      // Preserve authored paragraph breaks and Markdown quote lines.
+      body: (section.body ?? "").split(/\r?\n/).map(sanitizeProse).join("\n"),
       items: section.items?.map((item) => ({ ...item, title: sanitizeHeading(item.title), body: sanitizeProse(item.body) })),
       steps: section.steps?.map((step) => ({ ...step, title: sanitizeHeading(step.title), body: sanitizeProse(step.body) })),
       table: section.table

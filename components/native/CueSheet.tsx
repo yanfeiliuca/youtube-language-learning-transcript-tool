@@ -172,20 +172,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
                   />
                 }
               >
-                <svg
-                  width="50"
-                  height="44"
-                  viewBox="0 0 50 44"
-                  aria-hidden="true"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.5"
-                >
-                  <path d="M7 8h36v23H20l-8 6v-6H7z" strokeLinejoin="round" />
-                  <path d="M14 16h8m4 0h10M14 23h16" />
-                </svg>
-                <h2>{file?.name || t.drop}</h2>
-                <small>{t.hint}</small>
+                {file ? <strong>{file.name}</strong> : <small>{t.hint}</small>}
               </Dropzone>
             </div>
             {error && (
@@ -193,14 +180,14 @@ export function CueSheet({ t }: { t: UiStrings }) {
                 {error}
               </p>
             )}
-            <PrimaryAction
+            {file && <PrimaryAction
               data-tool-primary
               aria-disabled={busy}
               aria-busy={busy}
               onClick={load}
             >
               {busy ? t.reading : file ? t.importFile : t.missing}
-            </PrimaryAction>
+            </PrimaryAction>}
             {busy && <progress aria-label={t.progress} />}
           </>
         ) : (

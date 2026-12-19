@@ -1,4 +1,4 @@
-import { HeroTool, Section, Points, Faq, Closing } from '../Layout';
+import { inline, HeroTool, Section, Points, Faq, Closing } from '../Layout';
 import { SiteHeader, SiteFooter } from '../site/SiteChrome';
 import { uiStringsFor } from '../../lib/ui-strings';
 import type { NativeRouteProps } from './registry';
@@ -21,12 +21,16 @@ export default function Home({ content, config, route }: NativeRouteProps) {
       </table></div>
     ) : s.id === 'practice-and-export' ? (
       <figure>
-        <img src="/images/selected-intervals.png" alt="Two intervals retain their positions when the other intervals are left out." />
+        <img src="/images/selected-intervals.webp" width="1260" height="364" alt="Two intervals retain their positions when the other intervals are left out." />
         <figcaption>Original cues above, selected cues below.</figcaption>
       </figure>
     ) : undefined;
-    return <Section aside={example} key={s.id} id={s.id} title={s.title} lead={s.body} band={!!s.steps}>
-      <Points ordered={!!s.steps} items={items} />
+    return <Section aside={s.steps ? undefined : example} key={s.id} id={s.id} title={s.title} lead={s.body} band={!!s.steps}>
+      {s.steps && example}
+      {s.id === 'limits' ? <div className="ss-scroll"><table>
+        <thead><tr><th scope="col">Topic</th><th scope="col">What to expect</th></tr></thead>
+        <tbody>{items.map(item => <tr key={item.title}><th scope="row">{item.title}</th><td>{inline(item.text)}</td></tr>)}</tbody>
+      </table></div> : <Points ordered={!!s.steps} items={items} />}
       {s.id === 'practice-and-export' && <p><a href="/guides/shadow-with-subtitles/">Shadowing with subtitles: a short practice session</a></p>}
     </Section>;
   });

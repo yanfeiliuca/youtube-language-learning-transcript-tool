@@ -161,8 +161,10 @@ export function CueSheet({ t }: { t: UiStrings }) {
             >
               <Dropzone
                 over={over}
-                choose={t.choose}
-                file={
+              >
+                {file ? <strong>{file.name}</strong> : <small>{t.hint}</small>}
+                <label className={file ? "ss-file ss-secondary" : "ss-file ss-primary"}>
+                  {t.choose}
                   <input
                     ref={pick}
                     data-tool-input="subtitle"
@@ -170,9 +172,7 @@ export function CueSheet({ t }: { t: UiStrings }) {
                     accept=".srt,.vtt"
                     onChange={(e) => reset(e.target.files?.[0] || null)}
                   />
-                }
-              >
-                {file ? <strong>{file.name}</strong> : <small>{t.hint}</small>}
+                </label>
               </Dropzone>
             </div>
             {error && (
